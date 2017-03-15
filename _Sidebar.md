@@ -1,3 +1,3 @@
-### Configuration
+### Configuration Options
 * specStatus
 * specType
