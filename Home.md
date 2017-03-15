@@ -3,28 +3,27 @@ ReSpec is a tool that makes writing specifications easier. It handles things lik
 ## Getting Started
 All you need is an HTML Document and to set some configuration options. 
 
-```HTML
+```html
 <!DOCTYPE html>
 <html lang="nl">
   <head>
-    <meta charset='utf-8'>
+    <meta charset='utf-8'></meta>
     <title>Replace me with a real title</title>
     <script 
-     src='https://www.w3.org/Tools/respec/respec-w3c-common' 
-     class='remove'></script>
+    src='https://www.w3.org/Tools/respec/respec-w3c-common' class='remove'></script>
     <script class='remove'>
-      var respecConfig = {
-        specStatus: "GN-WV",
-        specType: "IM"
-        editors: [{
-          name: "Your Name",
-          company: "You company"
-          url: "http://your-site.com",
-        }],
-        edDraftURI: "http://some.draft.uri",
-        shortName: "dahut"
-        github: "https://some.github.repo",
-      };
+    var respecConfig = {
+      specStatus: "GN-WV",
+      specType: "IM"
+      editors: [{
+        name: "Your Name",
+        company: "You company"
+        url: "http://your-site.com",
+      }],
+      edDraftURI: "http://some.draft.uri",
+      shortName: "dahut"
+      github: "https://some.github.repo",
+    };
     </script>
   </head>
   <body>
@@ -42,14 +41,15 @@ All you need is an HTML Document and to set some configuration options.
       <h2><dfn>Foo</dfn> interface</h2>
       <pre class="idl">
       interface Foo {
-        attribute Bar bar;
-        void doTheFoo();
+          attribute Bar bar;
+          void doTheFoo();
       };
       </pre>
-     <p>The <a>Foo</a> interface is nice. Lets you do stuff.</p>
-     <p>The <dfn>bar</dfn> attribute, returns 🍺.</p>
-     <p>The <dfn>doTheFoo()</dfn> method, returns nothing.</p>
+      <p>The <a>Foo</a> interface is nice. Lets you do stuff.</p>
+      <p>The <dfn>bar</dfn> attribute, returns 🍺.</p>
+      <p>The <dfn>doTheFoo()</dfn> method, returns nothing.</p>
     </section>
   </body>
 </html>
 ```
+     
