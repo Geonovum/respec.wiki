@@ -24,7 +24,7 @@
 * data-oninclude
 * data-transform (Deprecated)
 * dir
-* lang
+* [lang](https://github.com/Geonovum/respec/wiki/lang)
 ### CSS Classes
 * appendix
 * ednote
