@@ -22,7 +22,6 @@
 * data-include-replace
 * data-number
 * data-oninclude
-* data-transform (Deprecated)
 * dir
 * [lang](https://github.com/Geonovum/respec/wiki/lang)
 ### CSS Classes
