@@ -9,3 +9,35 @@
 * [specStatus](https://github.com/Geonovum/respec/wiki/specStatus)
 * [specType](https://github.com/Geonovum/respec/wiki/specType)
 * [subtitle (W3C)](https://github.com/w3c/respec/wiki/subtitle)
+### Special `<section>` IDs
+* issue-summary
+### HTML elements
+* figure
+* section
+* title
+### HTML-attributes
+* data-cite
+* data-include
+* data-include-format
+* data-include-replace
+* data-number
+* data-oninclude
+* data-transform (Deprecated)
+* dir
+* lang
+### CSS Classes
+* appendix
+* ednote
+* example
+* highlight
+* informative
+* introductory
+* nohighlight
+* nolinks
+* notoc
+* note
+* practice
+* practicedesc
+* practicelab
+* remove
+* no-link-warnings
