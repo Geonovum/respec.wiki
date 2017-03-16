@@ -10,7 +10,7 @@ All you need is an HTML Document and to set some configuration options.
     <meta charset='utf-8'></meta>
     <title>Replace me with a real title</title>
     <script 
-    src='https://www.w3.org/Tools/respec/respec-w3c-common' class='remove'></script>
+    src='https://tools.geostandaarden.nl/respec/builds/respec-geonovum.js' class='remove'></script>
     <script class='remove'>
     var respecConfig = {
       specStatus: "GN-WV",
