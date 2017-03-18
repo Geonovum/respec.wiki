@@ -1,7 +1,7 @@
 ReSpec is a tool that makes writing specifications easier. It handles things like styling, referential integrity and bibliographical data. ReSpec has been built by W3C and their [ReSpec-wiki](https://github.com/w3c/respec/wiki) is available.
 
 ## Getting Started
-All you need is an HTML Document and to set some configuration options. 
+All you need is an HTML Document and to set some configuration options. Styling options are available on [W3C Sample Specification](https://w3c.github.io/tr-design/src/sample.html).
 
 ```html
 <!DOCTYPE html>
