@@ -14,14 +14,14 @@ All you need is an HTML Document and to set some configuration options. Styling 
     <script class='remove'>
     var respecConfig = {
       specStatus: "GN-WV",
-      specType: "IM"
+      specType: "IM",
       editors: [{
         name: "Your Name",
-        company: "You company"
+        company: "You company",
         url: "http://your-site.com",
       }],
       edDraftURI: "http://some.draft.uri",
-      shortName: "dahut"
+      shortName: "dahut",
       github: "https://some.github.repo",
     };
     </script>
