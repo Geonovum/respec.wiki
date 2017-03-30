@@ -20,7 +20,6 @@ All you need is an HTML Document and to set some configuration options. Styling 
         company: "You company",
         url: "http://your-site.com",
       }],
-      edDraftURI: "http://some.draft.uri",
       shortName: "dahut",
       github: "https://some.github.repo",
     };
