@@ -36,7 +36,7 @@
 * [nohighlight (W3C)](https://github.com/w3c/respec/wiki/nohighlight)
 * [nolinks (W3C)](https://github.com/w3c/respec/wiki/nolinks)
 * [notoc (W3C)](https://github.com/w3c/respec/wiki/notoc)
-* [note (W3C)](https://github.com/w3c/respec/wiki/note)
+* [note](https://github.com/Geonovum/respec/wiki/note)
 * [practice (W3C)](https://github.com/w3c/respec/wiki/practice)
 * [practicedesc (W3C)](https://github.com/w3c/respec/wiki/practicedesc)
 * [practicelab (W3C)](https://github.com/w3c/respec/wiki/practicelab)
