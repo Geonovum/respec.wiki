@@ -28,6 +28,7 @@
 * [dir (W3C)](https://github.com/w3c/respec/wiki/dir)
 * [lang](https://github.com/Geonovum/respec/wiki/lang)
 ### CSS Classes
+* [advisement](https://github.com/Geonovum/respec/wiki/advisement)
 * [appendix (W3C)](https://github.com/w3c/respec/wiki/appendix)
 * [ednote (W3C)](https://github.com/w3c/respec/wiki/ednote)
 * [example (W3C)](https://github.com/w3c/respec/wiki/example)
