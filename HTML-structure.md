@@ -1,4 +1,5 @@
 The HTML structure for ReSpec. Sections show up in the Table of Contents, unless a section contains the attribute: `class='notoc'`. Each section requires a header, e.g. `<h2>Section title</h2>`.
+See [w3schools](https://www.w3schools.com/html/) for specific HTML elements, such as: [images](https://www.w3schools.com/html/html_images.asp), [tables](https://www.w3schools.com/html/html_tables.asp), [lists](https://www.w3schools.com/html/html_lists.asp), [comments](https://www.w3schools.com/html/html_comments.asp), or [text formatting](https://www.w3schools.com/html/html_formatting.asp) (e.g. bold and italic).
 ```html
 <section id='abstract'>
   <p>
