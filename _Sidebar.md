@@ -41,4 +41,4 @@
 * [practicedesc (W3C)](https://github.com/w3c/respec/wiki/practicedesc)
 * [practicelab (W3C)](https://github.com/w3c/respec/wiki/practicelab)
 * [remove (W3C)](https://github.com/w3c/respec/wiki/remove)
-* [no-link-warnings (W3C)](https://github.com/w3c/respec/wiki/no--link--warnings)
+* warning
