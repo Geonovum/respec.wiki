@@ -1,4 +1,4 @@
-The .issue class is used to distinguish open issues.
+The .issue class is used to distinguish open issues. It is
 
 This class is currently valid on `<div>`, `<p>`, and `<span>`.
 ## Example
