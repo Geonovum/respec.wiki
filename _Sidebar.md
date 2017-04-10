@@ -33,6 +33,7 @@
 * [example (W3C)](https://github.com/w3c/respec/wiki/example)
 * [informative (W3C)](https://github.com/w3c/respec/wiki/informative)
 * [introductory (W3C)](https://github.com/w3c/respec/wiki/introductory)
+* [issue](https://github.com/Geonovum/respec/wiki/issue)
 * [nohighlight (W3C)](https://github.com/w3c/respec/wiki/nohighlight)
 * [nolinks (W3C)](https://github.com/w3c/respec/wiki/nolinks)
 * [notoc (W3C)](https://github.com/w3c/respec/wiki/notoc)
