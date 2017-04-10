@@ -41,4 +41,4 @@
 * [practicedesc (W3C)](https://github.com/w3c/respec/wiki/practicedesc)
 * [practicelab (W3C)](https://github.com/w3c/respec/wiki/practicelab)
 * [remove (W3C)](https://github.com/w3c/respec/wiki/remove)
-* warning
+* [warning](https://github.com/Geonovum/respec/wiki/warning)
