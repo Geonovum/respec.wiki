@@ -9,12 +9,14 @@ Also see [W3C Sample Specification](https://w3c.github.io/tr-design/src/sample.h
   .
   </p>
 </section>
+
 <section id='sotd'>
   <p>
   .
   .
   </p>
 </section>
+
 <section id='section-1'>
   <h2>Section title</h2>
     <p>
