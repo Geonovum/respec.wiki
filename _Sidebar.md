@@ -15,7 +15,7 @@
 * [issue-summary (W3C)](https://github.com/w3c/respec/wiki/issue-summary)
 * [table of figures](https://github.com/Geonovum/respec/wiki/table-of-figures)
 ### HTML elements
-* figure
+* [figure](https://github.com/Geonovum/respec/wiki/figure)
 * [section (W3C)](https://github.com/w3c/respec/wiki/section)
 * [title (W3C)](https://github.com/w3c/respec/wiki/title)
 ### HTML-attributes
