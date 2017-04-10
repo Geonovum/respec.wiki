@@ -32,7 +32,6 @@
 * [appendix (W3C)](https://github.com/w3c/respec/wiki/appendix)
 * [ednote (W3C)](https://github.com/w3c/respec/wiki/ednote)
 * [example (W3C)](https://github.com/w3c/respec/wiki/example)
-* highlight
 * [informative (W3C)](https://github.com/w3c/respec/wiki/informative)
 * [introductory (W3C)](https://github.com/w3c/respec/wiki/introductory)
 * [nohighlight (W3C)](https://github.com/w3c/respec/wiki/nohighlight)
