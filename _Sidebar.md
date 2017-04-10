@@ -12,12 +12,12 @@
 * [specType](https://github.com/Geonovum/respec/wiki/specType)
 * [subtitle (W3C)](https://github.com/w3c/respec/wiki/subtitle)
 ### Special `<section>` IDs
-* issue-summary
-* list of figures
+* [issue-summary](https://github.com/w3c/respec/wiki/issue-summary)
+* [table of figures](https://github.com/w3c/respec/wiki/figure)
 ### HTML elements
 * figure
-* section
-* title
+* [section](https://github.com/w3c/respec/wiki/section)
+* [title](https://github.com/w3c/respec/wiki/title)
 ### HTML-attributes
 * data-cite
 * data-include
