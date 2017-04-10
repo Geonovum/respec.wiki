@@ -23,7 +23,6 @@
 * [data-include (W3C)](https://github.com/w3c/respec/wiki/data--include)
 * [data-include-format (W3C)](https://github.com/w3c/respec/wiki/data-include-format)
 * [data-include-replace (W3C)](https://github.com/w3c/respec/wiki/data-include-replace)
-* data-number
 * [data-oninclude (W3C)](https://github.com/w3c/respec/wiki/data-oninclude)
 * [dir (W3C)](https://github.com/w3c/respec/wiki/dir)
 * [lang](https://github.com/Geonovum/respec/wiki/lang)
