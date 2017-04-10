@@ -1,6 +1,4 @@
-The .issue class is used to distinguish open issues. It is
-
-This class is currently valid on `<div>`, `<p>`, and `<span>`.
+The `.issue` class is used to distinguish open issues. This class is currently valid on `<div>`, `<p>`, and `<span>`.
 ## Example
 ```html
 <div class='issue' data-number='123' title='This is issue!'>
