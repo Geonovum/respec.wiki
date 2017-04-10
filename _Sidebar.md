@@ -12,7 +12,7 @@
 * [specType](https://github.com/Geonovum/respec/wiki/specType)
 * [subtitle (W3C)](https://github.com/w3c/respec/wiki/subtitle)
 ### Special `<section>` IDs
-* [issue-summary (W3C)](https://github.com/w3c/respec/wiki/issue-summary)
+* [issue-summary](https://github.com/Geonovum/respec/wiki/issue-summary)
 * [table of figures](https://github.com/Geonovum/respec/wiki/table-of-figures)
 ### HTML elements
 * [figure](https://github.com/Geonovum/respec/wiki/figure)
