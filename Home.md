@@ -5,24 +5,22 @@ All you need is an HTML Document and to set some configuration options. Styling 
 
 ```html
 <!DOCTYPE html>
-<html lang="nl">
+<html lang='nl'>
   <head>
     <meta charset='utf-8'>
     <title>Replace me with a real title</title>
-    <script 
-    src='https://tools.geostandaarden.nl/respec/builds/respec-geonovum.js' 
-    class='remove'></script>
+    <script src='https://tools.geostandaarden.nl/respec/builds/respec-geonovum.js' class='remove'></script>
     <script class='remove'>
     var respecConfig = {
-      specStatus: "GN-WV",
-      specType: "IM",
+      specStatus: 'GN-WV',
+      specType: 'IM',
       editors: [{
-        name: "Your Name",
-        company: "You company",
-        url: "http://your-site.com",
+        name: 'Your Name',
+        company: 'You company',
+        url: 'http://your-site.com',
       }],
-      shortName: "profile-iso21xxx",
-      github: "https://some.github.repo",
+      shortName: 'profile-iso21xxx',
+      github: 'https://some.github.repo',
     };
     </script>
   </head>
@@ -37,9 +35,9 @@ All you need is an HTML Document and to set some configuration options. Styling 
         This is required.
       </p>
     </section>
-    <section data-dfn-for="Foo">
+    <section data-dfn-for='Foo'>
       <h2><dfn>Foo</dfn> interface</h2>
-      <pre class="idl">
+      <pre class='idl'>
       interface Foo {
           attribute Bar bar;
           void doTheFoo();
@@ -52,4 +50,3 @@ All you need is an HTML Document and to set some configuration options. Styling 
   </body>
 </html>
 ```
-     
