@@ -6,12 +6,12 @@ All you need is an HTML Document and to set some configuration options. Styling 
 ```html
 <!DOCTYPE html>
 <html lang='nl'>
-  <head>
-    <meta charset='UTF-8'/>
-    <title>Replace me with a real title</title>
-    <script src='https://tools.geostandaarden.nl/respec/builds/respec-geonovum.js'
-    class='remove'></script>
-    <script class='remove'>
+
+<head>
+  <meta charset='UTF-8' />
+  <title>Replace me with a real title</title>
+  <script src='https://tools.geostandaarden.nl/respec/builds/respec-geonovum.js' class='remove'></script>
+  <script class='remove'>
     var respecConfig = {
       specStatus: 'GN-WV',
       specType: 'IM',
@@ -23,31 +23,31 @@ All you need is an HTML Document and to set some configuration options. Styling 
       shortName: 'profile-iso21xxx',
       github: 'https://some.github.repo',
     };
-    </script>
-  </head>
-  <body>
-    <section id='abstract'>
-      <p>
-        This is required.
-      </p>
-    </section>
-    <section id='sotd'>
-      <p>
-        This is required.
-      </p>
-    </section>
-    <section data-dfn-for='Foo'>
-      <h2><dfn>Foo</dfn> interface</h2>
-      <pre class='idl'>
+  </script>
+</head>
+
+<body>
+  <section id='abstract'>
+    <p> This is required. </p>
+  </section>
+  <section id='sotd'>
+    <p> This is required. </p>
+  </section>
+  <section data-dfn-for='Foo'>
+    <h2><dfn>Foo</dfn> interface</h2>
+    <pre class='idl'>
       interface Foo {
           attribute Bar bar;
           void doTheFoo();
       };
       </pre>
-      <p>The <a>Foo</a> interface is nice. Lets you do stuff.</p>
-      <p>The <dfn>bar</dfn> attribute, returns 🍺.</p>
-      <p>The <dfn>doTheFoo()</dfn> method, returns nothing.</p>
-    </section>
-  </body>
+    <p>The <a>Foo</a> interface is nice. Lets you do stuff.</p>
+    <p>The <dfn>bar</dfn> attribute, returns 🍺.
+    </p>
+    <p>The <dfn>doTheFoo()</dfn> method, returns nothing.
+    </p>
+  </section>
+</body>
+
 </html>
 ```
