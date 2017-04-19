@@ -3,6 +3,7 @@
 * [authors (W3C)](https://github.com/w3c/respec/wiki/authors)
 * [editors (W3C)](https://github.com/w3c/respec/wiki/editors)
 * [github](https://github.com/Geonovum/respec/wiki/github)
+* [localBiblio (W3C)](https://github.com/w3c/respec/wiki/localBiblio)
 * [logos (W3C)](https://github.com/w3c/respec/wiki/logos)
 * [otherLinks (W3C)](https://github.com/w3c/respec/wiki/otherLinks)
 * [previousMaturity (W3C)](https://github.com/w3c/respec/wiki/previousMaturity)
