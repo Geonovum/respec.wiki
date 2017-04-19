@@ -8,7 +8,7 @@ All you need is an HTML Document and to set some configuration options. Styling 
 <html lang='nl'>
 
 <head>
-  <meta charset='UTF-8' />
+  <meta charset='utf-8' />
   <title>Replace me with a real title</title>
   <script src='https://tools.geostandaarden.nl/respec/builds/respec-geonovum.js'
   class='remove'></script>
