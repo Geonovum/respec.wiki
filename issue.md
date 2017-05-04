@@ -8,5 +8,6 @@ The `.issue` class is used to distinguish open issues. This class is currently v
 Or inline issue:
 ```html
 <span class='issue'>This is clearly an inline issue.</span>
+
 <span class="note"><span class="marker">NOOT</span>This is clearly an inline issue.</span>
 ```
