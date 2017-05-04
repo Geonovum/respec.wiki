@@ -9,5 +9,6 @@ Or inline issue:
 ```html
 <span class='issue'>This is clearly an inline issue.</span>
 
+<!-- inline issue with marker -->
 <span class="note"><span class="marker">NOOT</span>This is clearly an inline issue.</span>
 ```
