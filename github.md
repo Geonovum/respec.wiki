@@ -1,4 +1,4 @@
-Links to the github repository and issues.
+Link to the github-base, wherefrom issues, rep, and gh-page are generated.
 ## Example
 ```javascript
 var respecConfig = {
