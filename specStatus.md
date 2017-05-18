@@ -9,8 +9,8 @@ The specification's type specifies the status of the document, e.g. in consultat
 | GN-BASIS    | Just the basic template, not a specification. Use this for public documentation produced by a group that has no current clear plan to be officially published.| None. |
 
 ## Example
-```
-var respecConfig = {
+```javascript
+const respecConfig = {
   specStatus: "GEO-WV",
 }
 ```
