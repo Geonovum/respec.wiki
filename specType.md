@@ -9,8 +9,8 @@ The specification's type specifies the type of the document, e.g. in information
 | HR       | Handreiking. | None. |
 | WA       | Werkafspraak. | None. |
 ## Example
-```
-var respecConfig = {
+```javascript
+const respecConfig = {
   specType: "IM",
 }
 ```
