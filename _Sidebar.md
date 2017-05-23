@@ -4,6 +4,7 @@
 * [authors (W3C)](https://github.com/w3c/respec/wiki/authors)
 * edDraftURI
 * [editors (W3C)](https://github.com/w3c/respec/wiki/editors)
+* format (markdown)
 * [github (W3C)](https://github.com/w3c/respec/wiki/github)
 * issueBase
 * [localBiblio (W3C)](https://github.com/w3c/respec/wiki/localBiblio)
