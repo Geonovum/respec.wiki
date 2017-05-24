@@ -13,7 +13,7 @@ All you need is an HTML Document and to set some configuration options. Styling 
   <script src='https://tools.geostandaarden.nl/respec/builds/respec-geonovum.js'
   class='remove'></script>
   <script class='remove'>
-    const respecConfig = {
+    var respecConfig = {
       specStatus: 'GN-WV',
       specType: 'IM',
       editors: [{
