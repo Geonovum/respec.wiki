@@ -2,16 +2,16 @@ The specification's publish domain, which is used to publish the specification o
 
 | *Abbrev*  | *Publish Domain* |
 | :---      | :---      |
-| imgeo     | IMGeo / BGT |
-| ro        | Ruimtelijke Ordening |
-| md        | Metadata |
-| kl        | Kabels en Leidingen |
-| bro       | Basisregistratie Ondergrond |
-| visu      | Visualisatie |
-| serv      | Services |
-| oov       | Openbare Orde en Veiligheid |
 | bor       | Beheer Openbare Ruimte |
+| bro       | Basisregistratie Ondergrond |
+| imgeo     | IMGeo / BGT |
+| kl        | Kabels en Leidingen |
+| md        | Metadata |
 | nen3610   | Basismodel NEN3610 |
+| oov       | Openbare Orde en Veiligheid |
+| ro        | Ruimtelijke Ordening |
+| serv      | Services |
+| visu      | Visualisatie |
 | wp        | White Paper |
 ## Example
 ```javascript
