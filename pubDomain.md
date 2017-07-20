@@ -12,7 +12,7 @@ The specification's publish domain, which is used to publish the specification o
 | oov       | Openbare Orde en Veiligheid |
 | bor       | Beheer Openbare Ruimte |
 | nen3610   | Basismodel NEN3610 |
-| bin       | Overig |
+| etc       | Overig |
 ## Example
 ```javascript
 var respecConfig = {
