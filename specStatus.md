@@ -10,7 +10,7 @@ The specification's type specifies the status of the document, e.g. in consultat
 
 ## Example
 ```javascript
-const respecConfig = {
+var respecConfig = {
   specStatus: "GEO-WV",
 }
 ```
