@@ -11,6 +11,6 @@ The specification's type specifies the status of the document, e.g. in consultat
 ## Example
 ```javascript
 var respecConfig = {
-  specStatus: "GEO-WV",
+  specStatus: "GN-WV",
 }
 ```
