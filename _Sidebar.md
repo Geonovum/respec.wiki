@@ -12,6 +12,7 @@
 * [otherLinks (W3C)](https://github.com/w3c/respec/wiki/otherLinks)
 * [previousMaturity (W3C)](https://github.com/w3c/respec/wiki/previousMaturity)
 * [previousPublishDate (W3C)](https://github.com/w3c/respec/wiki/previousPublishDate)
+* [pubDomain](pubDomain)
 * [publishDate (W3C)](https://github.com/w3c/respec/wiki/publishDate)
 * [shortName (W3C)](https://github.com/w3c/respec/wiki/shortName)
 * [specStatus](specStatus)
