@@ -1,4 +1,4 @@
-The specification's publish domain, which is used to publish the specification on docs.geostandaarden.
+The specification's publish domain, which is used to publish the specification on https://docs.geostandaarden.nl.
 
 | *Abbrev*  | *Publish Domain* |
 | :---      | :---      |
