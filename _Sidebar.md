@@ -3,7 +3,7 @@
 ### Configuration Options
 * [authors (W3C)](https://github.com/w3c/respec/wiki/authors)
 * [canonicalURI](canonicalURI)
-* edDraftURI
+* [edDraftURI](edDraftURI)
 * [editors (W3C)](https://github.com/w3c/respec/wiki/editors)
 * format (markdown)
 * [github (W3C)](https://github.com/w3c/respec/wiki/github)
