@@ -6,6 +6,7 @@ The specification's publish domain, which is used to publish the specification o
 | bro       | Basisregistratie Ondergrond |
 | imgeo     | IMGeo / BGT |
 | kl        | Kabels en Leidingen |
+| liv       | Landelijke Informatievoorziening Vastgoedgebruik |
 | md        | Metadata |
 | nen3610   | Basismodel NEN3610 |
 | oov       | Openbare Orde en Veiligheid |
