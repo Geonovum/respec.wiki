@@ -1,13 +1,16 @@
 ### [Home](https://github.com/Geonovum/respec/wiki)
 ### [HTML-structure](HTML-structure)
+### [Version URIs](versionURIs)
 ### Configuration Options
 * [authors (W3C)](https://github.com/w3c/respec/wiki/authors)
 * [canonicalURI](canonicalURI)
 * edDraftURI
 * [editors (W3C)](https://github.com/w3c/respec/wiki/editors)
+* [emailComments](emailComments)
 * format (markdown)
 * [github (W3C)](https://github.com/w3c/respec/wiki/github)
 * issueBase
+* [license](license)
 * [localBiblio (W3C)](https://github.com/w3c/respec/wiki/localBiblio)
 * [logos (W3C)](https://github.com/w3c/respec/wiki/logos)
 * [otherLinks (W3C)](https://github.com/w3c/respec/wiki/otherLinks)
