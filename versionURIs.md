@@ -8,7 +8,7 @@ Always shown.
 
 If the document is not a Werkversie, a URI is constructed in this format:
 
-```https://docs.geostandaarden.nl/{pubDomain}/{specStatus}/{specType}-{shortName}-{publishDate}/```
+```https://docs.geostandaarden.nl/{pubDomain}/{specStatus}-{specType}-{shortName}-{publishDate}/```
 
 If the document is a Werkversie (```specStatus="GN-WV"```), then this URI is the ```conf.edDraftURI```. The ```conf.edDraftURI``` is either explicitly specified in the ```respecConfig``` or based on the ```conf.github``` URI (see the W3c wikipage for [github](https://github.com/w3c/respec/wiki/github) ). The ```conf.github``` URI is transformed to a github.io URI using this format: ```https://github.com/{org}/{repo}``` will become ```https://{org}.github.io/{repo}/```.
 
