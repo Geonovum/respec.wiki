@@ -12,6 +12,7 @@ The specification's publish domain, which is used to publish the specification o
 | oov       | Openbare Orde en Veiligheid |
 | ro        | Ruimtelijke Ordening |
 | serv      | Services |
+| tpod      | Standaarden Omgevingswet |
 | visu      | Visualisatie |
 | wp        | White Paper |
 ## Example
