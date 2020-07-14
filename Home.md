@@ -52,3 +52,6 @@ All you need is an HTML Document and to set some configuration options. Styling 
 
 </html>
 ```
+
+## Preview the document
+For most Geonovum documents the Github repository is configured to publish pages on github.io. If you are looking for other ways to preview the document, or like to preview while making changes, see [Preview-a-Respec-document](https://github.com/Geonovum/respec/wiki/Preview-a-Respec-document)
